@@ -1,0 +1,1 @@
+Dette er en del af OOP-Workshop der strækker sig fra 27/11 2024 til 29/11 2024.
